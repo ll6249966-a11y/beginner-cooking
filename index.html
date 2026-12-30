@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="零基础也能学会的100道家常菜，按烹饪方式和时间找到适合你的菜谱。">
+    <title>新手学做饭</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+    <header class="site-header">
+        <div class="header-inner">
+            <a class="brand" href="#top"><span aria-hidden="true">🍅</span> 新手学做饭</a>
+            <nav aria-label="网站导航">
+                <a href="#top">首页</a>
+                <a href="#categories">烹饪方式</a>
+                <a href="#recipes">新手菜谱</a>
+            </nav>
+            <form class="search-form" role="search">
+                <input id="search-input" type="search" placeholder="搜索菜名" aria-label="搜索菜名" autocomplete="off">
+                <button type="submit" aria-label="查看搜索结果">搜索</button>
+            </form>
+        </div>
+    </header>
+    <main class="page">
+        <section class="banner">
+            <div class="banner-text">
+                <h1>从第一道菜开始</h1>
+                <p>用量写清楚，火候看得懂。</p>
+                <a class="primary-button" href="recipe.html?dish=tomato">学做番茄炒蛋 →</a>
+            </div>
+            <div class="banner-visual"><img src="images/banner.jpg" alt="手绘番茄炒蛋盖饭插画" width="1200" height="800"></div>
+        </section>
+        <section class="categories" id="categories">
+            <h2>按烹饪方式选菜</h2>
+            <div class="category-list" aria-label="烹饪方式筛选">
+                <button type="button" data-category="炒" aria-pressed="false"><img src="images/stir-fry.webp" alt=""><span>炒</span></button>
+                <button type="button" data-category="蒸" aria-pressed="false"><img src="images/steam.webp" alt=""><span>蒸</span></button>
+                <button type="button" data-category="煮" aria-pressed="false"><img src="images/boil.webp" alt=""><span>煮</span></button>
+                <button type="button" data-category="煎" aria-pressed="false"><img src="images/pan-fry.webp" alt=""><span>煎</span></button>
+                <button type="button" data-category="凉拌" aria-pressed="false"><img src="images/salad.webp" alt=""><span>凉拌</span></button>
+                <button type="button" data-category="炖" aria-pressed="false"><img src="images/stew.webp" alt=""><span>炖</span></button>
+                <button type="button" data-category="红烧" aria-pressed="false"><img src="images/braise.webp" alt=""><span>红烧</span></button>
+            </div>
+        </section>
+        <section class="recipes" id="recipes">
+            <div class="section-heading">
+                <h2>新手推荐菜谱</h2>
+                <div class="time-filter" aria-label="烹饪时间筛选">
+                    <button type="button" data-time="all" aria-pressed="true">全部</button>
+                    <button type="button" data-time="15" aria-pressed="false">15分钟内</button>
+                    <button type="button" data-time="30" aria-pressed="false">30分钟内</button>
+                    <button type="button" data-time="long" aria-pressed="false">30分钟以上</button>
+                </div>
+            </div>
+            <div class="result-bar">
+                <p id="recipe-count" aria-live="polite"></p>
+                <button class="text-button" id="clear-filters" type="button" hidden>清除筛选</button>
+            </div>
+            <div id="empty-message" hidden>
+                <span class="empty-icon" aria-hidden="true">🍳</span>
+                <p>暂时没有找到符合条件的菜谱。</p>
+                <button id="empty-reset" class="outline-button" type="button">查看全部菜谱</button>
+            </div>
+            <div class="recipe-list" id="recipe-list"></div>
+            <noscript><p>请允许浏览器运行 JavaScript，以查看菜谱。</p></noscript>
+            <div class="load-more-row" id="load-more-row" hidden>
+                <button id="load-more" type="button" class="outline-button">加载更多菜谱</button>
+                <span id="load-progress"></span>
+            </div>
+        </section>
+    </main>
+    <footer class="footer">
+        <strong>🍅 新手学做饭</strong>
+        <p>从第一道菜开始，好好照顾自己。</p>
+        <small>© 2026 新手学做饭 · 菜品图片为 AI 生成的成品参考图。</small>
+    </footer>
+    <script src="recipes-data.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,29 @@
+新手学做饭 · 100 道菜谱版
+
+【使用方法】
+1. 将 ZIP 完整解压到本地文件夹。不要在压缩包内部直接打开网页。
+2. 双击 cooking 文件夹中的 index.html，即可在浏览器中查看。不需要安装服务器、数据库或额外软件。
+3. 如需继续开发，在 VS Code 中打开 cooking 文件夹。原始版本请继续作为备份。
+
+【本版变化】
+保留原来的 7 道菜与 7 类烹饪方式；新增 93 道菜。
+炒 25、蒸 15、煮 15、煎 10、凉拌 15、炖 10、红烧 10，共 100 道。
+搜索、分类和时间可组合筛选；再次点击分类取消；支持清除条件及无结果提示。
+首页首次展示 12 道，点击“加载更多菜谱”继续展示，所有 100 道皆可直接搜索。
+图片统一压缩为 WebP，保留原始手绘 Banner 插画及分类图案。无需网络加载图片。
+适配电脑、平板和手机屏幕。文件可部署到静态网站托管服务；本 ZIP 本身不是公网网站。
+
+【以后怎么增加菜谱】
+所有内容集中在 recipes-data.js，保持每个菜品 ID 唯一，每条记录包含：
+name 菜名、category 烹饪方式、image 图片相对路径、description 简介、
+time（格式如 15分钟 · 2人份 · 新手）、ingredients 食材数组、steps 步骤数组、tips 小贴士。
+在文件末尾添加 recipes.新ID = { ... }; 即可，无需修改卡片或详情页结构。
+将对应图片放进 images/dishes 文件夹，并写入正确的相对路径。
+如需备份，请保存整个 cooking 文件夹。
+
+【内容说明】
+菜品照片为 AI 生成参考图，并非逐道实拍；摆盘与调味细节可能与实际做法略有区别。
+菜谱用量、时间为家常参考，尚未逐道进行厨房实测。正式发布给公众前，建议实际试做并校对。
+食品安全提示参考：
+FoodSafety.gov 食品安全温度指南：https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures
+FDA 蔬果安全处理：https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely

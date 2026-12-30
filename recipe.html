@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>菜谱详情 - 新手学做饭</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="recipe-detail">
+        <a href="index.html" class="back-home">← 返回首页</a>
+        <div id="not-found" hidden>
+            <h1>没有找到这道菜</h1>
+            <p>返回首页，看看其他菜谱吧。</p>
+        </div>
+        <div id="detail-content">
+            <div class="detail-banner">
+                <figure class="detail-photo">
+                    <img id="recipe-image" alt="">
+                    <figcaption>AI 生成成品参考图</figcaption>
+                </figure>
+                <div class="detail-info">
+                    <span class="method-tag" id="recipe-category"></span>
+                    <h1 id="recipe-name"></h1>
+                    <p id="recipe-description"></p>
+                    <p id="recipe-time" class="detail-meta"></p>
+                </div>
+            </div>
+            <section class="ingredients">
+                <h2>食材准备</h2>
+                <ul id="ingredient-list"></ul>
+            </section>
+            <section class="cooking-steps">
+                <h2>制作步骤</h2>
+                <ol id="step-list"></ol>
+            </section>
+            <section class="cooking-tips">
+                <h2>新手小贴士</h2>
+                <p id="recipe-tips"></p>
+            </section>
+            <section class="food-safety">
+                <h2>烹饪小提醒</h2>
+                <p>用量、时间为参考，请根据食材大小及厨具调整。生熟食材的刀具、砧板分开，食物充分加热后再食用。肉类建议使用食品温度计判断熟度：禽肉最厚处至少达到74℃，猪牛肉末至少71℃；整块猪牛肉至少63℃并静置3分钟，鱼肉至少63℃。鸡蛋煮至蛋白、蛋黄凝固。</p>
+                <a href="https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures" target="_blank" rel="noopener noreferrer">参考：FoodSafety.gov 食品安全温度指南</a>
+            </section>
+        </div>
+    </main>
+    <footer class="footer"><strong>🍅 新手学做饭</strong><p>从第一道菜开始，好好照顾自己。</p></footer>
+    <script src="recipes-data.js"></script>
+    <script src="recipe.js"></script>
+</body>
+</html>
